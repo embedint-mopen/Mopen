@@ -27,7 +27,7 @@ Mopen needs macOS 26 or later. It is signed with a Developer ID and notarised by
 Click the Mopen icon in the menu bar and choose Settings…
 
 - **File Types:** group extensions into rules (one "Web pages" rule can cover html, htm, and xhtml) and list the apps to offer for each, in order. Register hands those types to Mopen; macOS asks you to confirm each type once. Restore previous handlers gives every type back to the app that had it before.
-- **Web Links:** the browser that clicked web links go to. When you register .html files with Mopen, macOS also treats Mopen as your web browser, so Mopen passes every clicked link straight on to the browser you choose here. HTML files still get the popup.
+- **Web Links:** the browser that clicked web links open in. When you register .html files with Mopen, macOS also treats Mopen as your web browser, so Mopen passes every clicked link straight on to the browser you choose here. HTML files still get the popup.
 - **General:** open at login, where the popup appears, and updates.
 
 Installing Mopen changes no file associations by itself. Only Register does.
