@@ -10,7 +10,7 @@
 
 ## What it does
 
-Mopen sits in the menu bar. For the file types you hand it, a double-click no longer goes straight to one app: a small row of app icons appears at the pointer, and you pick the one you want this time.
+Mopen sits in the menu bar. For the file types you register with it, a double-click no longer goes straight to one app: a small row of app icons appears at the pointer, and you pick the one you want to use to open the file this time.
 
 Return opens the selected app, the arrow keys or Tab move, the number keys pick directly, and Esc or a click outside cancels. A file type with only one app in its list opens straight away, because one app is not a choice.
 
