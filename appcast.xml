@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Mopen</title>
+    <item>
+      <title>Version 3.4</title>
+      <pubDate>Sun, 13 Dec 2026 23:25:23 -0600</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>3.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Mopen now updates itself. It checks for a new version once a day and asks before installing it.</p>
+<ul>
+<li>Check for Updates… in the menu bar menu and in Settings › About.</li>
+<li>Settings › General can turn the daily check off, or let updates install without asking.</li>
+<li>Settings › About links to Mopen's page on GitHub.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-mopen/Mopen/releases/download/v3.4/Mopen-3.4.dmg" length="2594071" type="application/octet-stream" sparkle:edSignature="unvBUCqEiNM/ZChNBDNOKkupM+llfx4gFK76jgELOjcx1GgwQRZbDcXdBvJifg8zOtKlWn7vFf0nVq0EaqvKBA=="/>
+    </item>
+  </channel>
+</rss>
