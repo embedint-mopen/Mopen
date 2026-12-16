@@ -14,7 +14,7 @@
 <li>Settings › General can turn the daily check off, or let updates install without asking.</li>
 <li>Settings › About links to Mopen's page on GitHub.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/embedint-mopen/Mopen/releases/download/v3.4/Mopen-3.4.dmg" length="2594071" type="application/octet-stream" sparkle:edSignature="unvBUCqEiNM/ZChNBDNOKkupM+llfx4gFK76jgELOjcx1GgwQRZbDcXdBvJifg8zOtKlWn7vFf0nVq0EaqvKBA=="/>
+      <enclosure url="https://github.com/embedint-mopen/Mopen/releases/download/v3.4/Mopen-3.4.dmg" length="2594357" type="application/octet-stream" sparkle:edSignature="ciB2PZKkejT4F7jq0rDB5B9/jb0GyrqRcHQnqzbZLUl30vQC5E/TbSmuiEqFf/98AWwQ+yCH1tHSOESbfkgIDA=="/>
     </item>
   </channel>
 </rss>
